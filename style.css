@@ -343,6 +343,24 @@ h1 {
 	overflow-wrap: anywhere;
 }
 
+.legal p + p,
+.legal p + ul,
+.legal ul + p {
+	margin-top: 12px;
+}
+
+.legal ul {
+	margin: 12px 0 0;
+	padding-left: 1.2em;
+	font-size: 1rem;
+	line-height: 1.55;
+	overflow-wrap: anywhere;
+}
+
+.legal li + li {
+	margin-top: 8px;
+}
+
 .legal a {
 	color: var(--text);
 	text-decoration: underline;
@@ -481,7 +499,8 @@ h1 {
 	}
 
 	.legal p,
-	.legal address {
+	.legal address,
+	.legal ul {
 		font-size: 1.08rem;
 	}
 }
